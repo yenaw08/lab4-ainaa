@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "164659894277",
+    "project_id": "lab4-ainaa-e8391",
+    "storage_bucket": "lab4-ainaa-e8391.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164659894277:android:e4ce6adfda527598f4a46c",
+        "android_client_info": {
+          "package_name": "com.example.lab4_ainaa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgvgn8k46tYpf9cbnHgfFRM1tSq_zGiKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
